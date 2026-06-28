@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sqlite-explorer": {
+      "command": "python",
+      "args": ["-m", "sqlite_mcp_server.server"],
+      "env": {
+        "SQLITE_DB_PATH": "/absolute/path/to/your/database.db"
+      }
+    }
+  }
+}

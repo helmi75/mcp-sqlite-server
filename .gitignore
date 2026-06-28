@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated demo database (reproducible via scripts/seed_db.py)
+*.db
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
